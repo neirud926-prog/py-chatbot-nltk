@@ -5,10 +5,6 @@
 chatbot_model.keras
 chatbot_vocab.pkl
 
-# User credentials & personal data — never commit these
-User.jsonl
-UserData.jsonl
-
 # VS Code settings
 .vscode/
 
