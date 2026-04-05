@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Trained model & vocab cache (regenerated on first run)
+chatbot_model.keras
+chatbot_vocab.pkl
+
+# User credentials & personal data — never commit these
+User.jsonl
+UserData.jsonl
+
+# VS Code settings
+.vscode/
+
+# Python cache
+__pycache__/
+*.py[cod]
